@@ -5,61 +5,132 @@ html,body{margin:0;height:100%;background:#000;overflow:hidden}
 body{display:flex;align-items:center;justify-content:center}
 #s{position:relative;width:min(100vw,177.78vh);aspect-ratio:16/9}
 img{width:100%;height:100%;display:block}
-div div{position:absolute;pointer-events:none}
+#s div{position:absolute;pointer-events:none}
 .f,.s{overflow:hidden}
-.f i,.s i{position:absolute;display:block;will-change:transform}
-.h i{top:0;height:100%;width:25%;left:-25%;background:linear-gradient(90deg,transparent,#bff4ffcc,transparent);animation:x 4s linear infinite}
-.v i{left:0;width:100%;height:35%;top:-35%;background:linear-gradient(transparent,#bff4ffcc,transparent);animation:y 2.5s linear infinite}
-.r i{animation-direction:reverse}
-@keyframes x{to{transform:translateX(500%)}}
+i{position:absolute;display:block;will-change:transform}
+.h i{top:0;height:100%;width:30%;left:-30%;background:linear-gradient(90deg,transparent,#fff1c4,transparent);animation:x linear infinite}
+.v i{left:0;width:100%;height:35%;top:-35%;background:linear-gradient(transparent,#fff1c4,transparent);animation:y linear infinite}
+@keyframes x{to{transform:translateX(434%)}}
 @keyframes y{to{transform:translateY(386%)}}
 .g{border-radius:50%;background:radial-gradient(closest-side,var(--c),transparent);opacity:0;animation:p ease-in-out infinite}
-@keyframes p{50%{opacity:.75}}
-.d{border-radius:50%;background:#fff;box-shadow:0 0 8px 3px #ff8a5a;opacity:0;animation:b 14.4s infinite}
-@keyframes b{3%,8%{opacity:1}12%{opacity:0}}
-.s i{left:0;top:-8%;width:100%;height:8%;background:linear-gradient(transparent,#8fc8ff2e,transparent);animation:w 7s linear infinite}
-@keyframes w{to{transform:translateY(1350%)}}
+@keyframes p{50%{opacity:.85}}
+.k{border-radius:99px;background:var(--c);opacity:0;animation:k infinite}
+@keyframes k{8%{opacity:.45}20%{opacity:0}}
+.spin{inset:0;animation:r linear infinite}
+b{position:absolute;left:calc(50% - 6px);top:-6px;width:12px;height:12px;border-radius:50%;background:#fff;box-shadow:0 0 10px 4px #ffb347}
+@keyframes r{to{transform:rotate(360deg)}}
+.s i{left:0;top:-10%;width:100%;height:10%;background:linear-gradient(transparent,#d9b8ff26,transparent);animation:w 7s linear infinite}
+.wide i{left:-6%;top:0;width:6%;height:100%;background:linear-gradient(90deg,transparent,#ffb3801f,transparent);animation:a 11s linear infinite}
+@keyframes w{to{transform:translateY(1100%)}}
+@keyframes a{to{transform:translateX(1770%)}}
 </style></head><body>
 <div id="s"><img src="voyager.jpg" alt="U.S.S. Voyager museum display">
-<div class="f h" style="left:38.354%;top:33.678%;width:19.371%;height:0.828%"><i></i></div>
-<div class="f h r" style="left:58.967%;top:28.709%;width:13.548%;height:0.759%"><i></i></div>
-<div class="f v" style="left:57.764%;top:20.359%;width:0.466%;height:13.734%"><i></i></div>
-<div class="f v r" style="left:58.424%;top:21.532%;width:0.466%;height:12.629%"><i></i></div>
-<div class="f v" style="left:33.812%;top:34.507%;width:0.388%;height:6.901%"><i></i></div>
-<div class="f v" style="left:72.554%;top:26.570%;width:0.505%;height:7.937%"><i></i></div>
-<div class="f h r" style="left:10.404%;top:44.168%;width:14.441%;height:0.828%"><i></i></div>
-<div class="g" style="left:27.950%;top:43.133%;width:3.494%;height:4.141%;--c:#ff6a3d;animation-duration:3s;animation-delay:-0s"></div>
-<div class="g" style="left:10.773%;top:42.063%;width:1.747%;height:5.176%;--c:#ff4a2a;animation-duration:2.5s;animation-delay:-2.5s"></div>
-<div class="g" style="left:13.878%;top:42.063%;width:1.747%;height:5.176%;--c:#ff4a2a;animation-duration:2.5s;animation-delay:-2.0s"></div>
-<div class="g" style="left:16.984%;top:42.063%;width:1.747%;height:5.176%;--c:#ff4a2a;animation-duration:2.5s;animation-delay:-1.5s"></div>
-<div class="g" style="left:20.089%;top:42.063%;width:1.747%;height:5.176%;--c:#ff4a2a;animation-duration:2.5s;animation-delay:-1.0s"></div>
-<div class="g" style="left:22.807%;top:42.063%;width:1.747%;height:5.176%;--c:#ff4a2a;animation-duration:2.5s;animation-delay:-0.5s"></div>
-<div class="g" style="left:53.766%;top:35.059%;width:2.329%;height:6.211%;--c:#ff8a4a;animation-duration:2.2s;animation-delay:-0s"></div>
-<div class="g" style="left:41.751%;top:34.679%;width:2.135%;height:5.176%;--c:#ff5030;animation-duration:4s;animation-delay:-0s"></div>
-<div class="g" style="left:49.418%;top:76.398%;width:1.863%;height:3.313%;--c:#ff3a2a;animation-duration:2s;animation-delay:-0s"></div>
-<div class="g" style="left:43.478%;top:72.326%;width:2.329%;height:2.070%;--c:#6ac8ff;animation-duration:3s;animation-delay:-1s"></div>
-<div class="g" style="left:42.896%;top:83.299%;width:2.329%;height:2.070%;--c:#6ac8ff;animation-duration:3s;animation-delay:-1s"></div>
-<div class="g" style="left:83.191%;top:90.959%;width:3.494%;height:4.831%;--c:#3fd0ff;animation-duration:3.4s;animation-delay:-0s"></div>
-<div class="g" style="left:93.672%;top:90.959%;width:3.494%;height:4.831%;--c:#3fd0ff;animation-duration:3.4s;animation-delay:-1.7s"></div>
-<div class="g" style="left:94.216%;top:66.598%;width:1.553%;height:13.112%;--c:#7adfff;animation-duration:2.8s;animation-delay:-0s"></div>
-<div class="d" style="left:55.707%;top:20.152%;width:0.466%;height:0.828%;animation-delay:0.0s"></div>
-<div class="d" style="left:59.821%;top:20.152%;width:0.466%;height:0.828%;animation-delay:0.8s"></div>
-<div class="d" style="left:61.025%;top:24.638%;width:0.466%;height:0.828%;animation-delay:1.6s"></div>
-<div class="d" style="left:61.879%;top:26.501%;width:0.466%;height:0.828%;animation-delay:2.4s"></div>
-<div class="d" style="left:62.888%;top:21.670%;width:0.466%;height:0.828%;animation-delay:3.2s"></div>
-<div class="d" style="left:72.593%;top:26.363%;width:0.466%;height:0.828%;animation-delay:4.0s"></div>
-<div class="d" style="left:75.815%;top:25.259%;width:0.466%;height:0.828%;animation-delay:4.8s"></div>
-<div class="d" style="left:80.978%;top:28.571%;width:0.466%;height:0.828%;animation-delay:5.6s"></div>
-<div class="d" style="left:46.623%;top:24.845%;width:0.466%;height:0.828%;animation-delay:6.4s"></div>
-<div class="d" style="left:43.051%;top:30.918%;width:0.466%;height:0.828%;animation-delay:7.2s"></div>
-<div class="d" style="left:42.585%;top:35.473%;width:0.466%;height:0.828%;animation-delay:8.0s"></div>
-<div class="d" style="left:35.287%;top:36.577%;width:0.466%;height:0.828%;animation-delay:8.8s"></div>
-<div class="d" style="left:33.773%;top:33.885%;width:0.466%;height:0.828%;animation-delay:9.6s"></div>
-<div class="d" style="left:31.832%;top:34.300%;width:0.466%;height:0.828%;animation-delay:10.4s"></div>
-<div class="d" style="left:66.421%;top:33.678%;width:0.466%;height:0.828%;animation-delay:11.2s"></div>
-<div class="d" style="left:60.365%;top:31.884%;width:0.466%;height:0.828%;animation-delay:12.0s"></div>
-<div class="d" style="left:58.540%;top:34.921%;width:0.466%;height:0.828%;animation-delay:12.8s"></div>
-<div class="d" style="left:54.697%;top:37.750%;width:0.466%;height:0.828%;animation-delay:13.6s"></div>
-<div class="s" style="left:30.668%;top:61.767%;width:32.609%;height:33.954%"><i></i></div>
-<div class="s" style="left:64.363%;top:61.767%;width:32.609%;height:33.954%"><i></i></div>
+<div class="f h" style="left:34.666%;top:32.091%;width:22.399%;height:1.242%"><i style="animation-duration:4s;animation-direction:normal"></i></div>
+<div class="f h" style="left:57.298%;top:26.708%;width:14.829%;height:1.035%"><i style="animation-duration:3.5s;animation-direction:reverse"></i></div>
+<div class="f v" style="left:55.939%;top:17.667%;width:0.543%;height:14.424%"><i style="animation-duration:3s;animation-direction:normal"></i></div>
+<div class="f v" style="left:56.677%;top:18.979%;width:0.543%;height:14.217%"><i style="animation-duration:3s;animation-direction:reverse"></i></div>
+<div class="f v" style="left:34.744%;top:32.160%;width:0.505%;height:4.900%"><i style="animation-duration:2s;animation-direction:normal"></i></div>
+<div class="f v" style="left:72.205%;top:24.431%;width:0.505%;height:8.834%"><i style="animation-duration:2.5s;animation-direction:reverse"></i></div>
+<div class="f v" style="left:29.814%;top:32.091%;width:0.388%;height:9.317%"><i style="animation-duration:1.4s;animation-direction:normal"></i></div>
+<div class="f h" style="left:11.258%;top:45.825%;width:14.169%;height:0.552%"><i style="animation-duration:3s;animation-direction:reverse"></i></div>
+<div class="g" style="left:11.879%;top:43.754%;width:0.854%;height:1.794%;--c:#ffd27a;animation-duration:1.9s;animation-delay:-0.00s"></div>
+<div class="g" style="left:11.879%;top:46.653%;width:0.854%;height:1.794%;--c:#ffd27a;animation-duration:1.9s;animation-delay:-0.00s"></div>
+<div class="g" style="left:12.578%;top:43.754%;width:0.854%;height:1.794%;--c:#ffd27a;animation-duration:1.9s;animation-delay:-0.10s"></div>
+<div class="g" style="left:12.578%;top:46.653%;width:0.854%;height:1.794%;--c:#ffd27a;animation-duration:1.9s;animation-delay:-0.10s"></div>
+<div class="g" style="left:13.315%;top:43.754%;width:0.854%;height:1.794%;--c:#ffd27a;animation-duration:1.9s;animation-delay:-0.20s"></div>
+<div class="g" style="left:13.315%;top:46.653%;width:0.854%;height:1.794%;--c:#ffd27a;animation-duration:1.9s;animation-delay:-0.20s"></div>
+<div class="g" style="left:14.014%;top:43.754%;width:0.854%;height:1.794%;--c:#ffd27a;animation-duration:1.9s;animation-delay:-0.30s"></div>
+<div class="g" style="left:14.014%;top:46.653%;width:0.854%;height:1.794%;--c:#ffd27a;animation-duration:1.9s;animation-delay:-0.30s"></div>
+<div class="g" style="left:14.713%;top:43.754%;width:0.854%;height:1.794%;--c:#ffd27a;animation-duration:1.9s;animation-delay:-0.40s"></div>
+<div class="g" style="left:14.713%;top:46.653%;width:0.854%;height:1.794%;--c:#ffd27a;animation-duration:1.9s;animation-delay:-0.40s"></div>
+<div class="g" style="left:15.411%;top:43.754%;width:0.854%;height:1.794%;--c:#ffd27a;animation-duration:1.9s;animation-delay:-0.50s"></div>
+<div class="g" style="left:15.411%;top:46.653%;width:0.854%;height:1.794%;--c:#ffd27a;animation-duration:1.9s;animation-delay:-0.50s"></div>
+<div class="g" style="left:16.149%;top:43.754%;width:0.854%;height:1.794%;--c:#ffd27a;animation-duration:1.9s;animation-delay:-0.60s"></div>
+<div class="g" style="left:16.149%;top:46.653%;width:0.854%;height:1.794%;--c:#ffd27a;animation-duration:1.9s;animation-delay:-0.60s"></div>
+<div class="g" style="left:16.848%;top:43.754%;width:0.854%;height:1.794%;--c:#ffd27a;animation-duration:1.9s;animation-delay:-0.70s"></div>
+<div class="g" style="left:16.848%;top:46.653%;width:0.854%;height:1.794%;--c:#ffd27a;animation-duration:1.9s;animation-delay:-0.70s"></div>
+<div class="g" style="left:17.585%;top:43.754%;width:0.854%;height:1.794%;--c:#ffd27a;animation-duration:1.9s;animation-delay:-0.80s"></div>
+<div class="g" style="left:17.585%;top:46.653%;width:0.854%;height:1.794%;--c:#ffd27a;animation-duration:1.9s;animation-delay:-0.80s"></div>
+<div class="g" style="left:18.284%;top:43.754%;width:0.854%;height:1.794%;--c:#ffd27a;animation-duration:1.9s;animation-delay:-0.90s"></div>
+<div class="g" style="left:18.284%;top:46.653%;width:0.854%;height:1.794%;--c:#ffd27a;animation-duration:1.9s;animation-delay:-0.90s"></div>
+<div class="g" style="left:18.983%;top:43.754%;width:0.854%;height:1.794%;--c:#ffd27a;animation-duration:1.9s;animation-delay:-1.00s"></div>
+<div class="g" style="left:18.983%;top:46.653%;width:0.854%;height:1.794%;--c:#ffd27a;animation-duration:1.9s;animation-delay:-1.00s"></div>
+<div class="g" style="left:19.720%;top:43.754%;width:0.854%;height:1.794%;--c:#ffd27a;animation-duration:1.9s;animation-delay:-1.10s"></div>
+<div class="g" style="left:19.720%;top:46.653%;width:0.854%;height:1.794%;--c:#ffd27a;animation-duration:1.9s;animation-delay:-1.10s"></div>
+<div class="g" style="left:20.419%;top:43.754%;width:0.854%;height:1.794%;--c:#ffd27a;animation-duration:1.9s;animation-delay:-1.20s"></div>
+<div class="g" style="left:20.419%;top:46.653%;width:0.854%;height:1.794%;--c:#ffd27a;animation-duration:1.9s;animation-delay:-1.20s"></div>
+<div class="g" style="left:21.157%;top:43.754%;width:0.854%;height:1.794%;--c:#ffd27a;animation-duration:1.9s;animation-delay:-1.30s"></div>
+<div class="g" style="left:21.157%;top:46.653%;width:0.854%;height:1.794%;--c:#ffd27a;animation-duration:1.9s;animation-delay:-1.30s"></div>
+<div class="g" style="left:21.856%;top:43.754%;width:0.854%;height:1.794%;--c:#ffd27a;animation-duration:1.9s;animation-delay:-1.40s"></div>
+<div class="g" style="left:21.856%;top:46.653%;width:0.854%;height:1.794%;--c:#ffd27a;animation-duration:1.9s;animation-delay:-1.40s"></div>
+<div class="g" style="left:22.554%;top:43.754%;width:0.854%;height:1.794%;--c:#ffd27a;animation-duration:1.9s;animation-delay:-1.50s"></div>
+<div class="g" style="left:22.554%;top:46.653%;width:0.854%;height:1.794%;--c:#ffd27a;animation-duration:1.9s;animation-delay:-1.50s"></div>
+<div class="g" style="left:23.292%;top:43.754%;width:0.854%;height:1.794%;--c:#ffd27a;animation-duration:1.9s;animation-delay:-1.60s"></div>
+<div class="g" style="left:23.292%;top:46.653%;width:0.854%;height:1.794%;--c:#ffd27a;animation-duration:1.9s;animation-delay:-1.60s"></div>
+<div class="g" style="left:23.991%;top:43.754%;width:0.854%;height:1.794%;--c:#ffd27a;animation-duration:1.9s;animation-delay:-1.70s"></div>
+<div class="g" style="left:23.991%;top:46.653%;width:0.854%;height:1.794%;--c:#ffd27a;animation-duration:1.9s;animation-delay:-1.70s"></div>
+<div class="g" style="left:24.651%;top:43.754%;width:0.854%;height:1.794%;--c:#ffd27a;animation-duration:1.9s;animation-delay:-1.80s"></div>
+<div class="g" style="left:24.651%;top:46.653%;width:0.854%;height:1.794%;--c:#ffd27a;animation-duration:1.9s;animation-delay:-1.80s"></div>
+<div class="g" style="left:28.533%;top:44.168%;width:3.106%;height:4.141%;--c:#ff2a3a;animation-duration:2.6s;animation-delay:-0.00s"></div>
+<div class="g" style="left:54.348%;top:34.507%;width:2.329%;height:6.211%;--c:#4fd8ff;animation-duration:2.4s;animation-delay:-0.00s"></div>
+<div class="g" style="left:38.141%;top:32.919%;width:2.911%;height:6.211%;--c:#ffa530;animation-duration:4s;animation-delay:-0.00s"></div>
+<div class="g" style="left:33.113%;top:27.674%;width:9.317%;height:4.141%;--c:#ffa53088;animation-duration:6s;animation-delay:-0.00s"></div>
+<div class="g" style="left:41.731%;top:38.716%;width:2.329%;height:4.141%;--c:#ffa530;animation-duration:3s;animation-delay:-0.00s"></div>
+<div class="g" style="left:49.495%;top:34.576%;width:5.047%;height:5.521%;--c:#ffb347;animation-duration:1.6s;animation-delay:-0.00s"></div>
+<div class="g" style="left:30.590%;top:31.608%;width:3.882%;height:2.070%;--c:#4fd8ff;animation-duration:1.8s;animation-delay:-0.00s"></div>
+<div class="k" style="left:57.764%;top:40.511%;width:2.795%;height:1.518%;--c:#fff;animation-duration:2.5s;animation-delay:-2.50s"></div>
+<div class="k" style="left:57.764%;top:42.236%;width:2.795%;height:1.518%;--c:#fff;animation-duration:2.5s;animation-delay:-2.10s"></div>
+<div class="k" style="left:57.764%;top:43.892%;width:2.795%;height:1.518%;--c:#fff;animation-duration:2.5s;animation-delay:-1.70s"></div>
+<div class="k" style="left:57.764%;top:45.618%;width:2.795%;height:1.518%;--c:#fff;animation-duration:2.5s;animation-delay:-1.30s"></div>
+<div class="k" style="left:57.764%;top:47.412%;width:2.795%;height:1.518%;--c:#fff;animation-duration:2.5s;animation-delay:-0.90s"></div>
+<div class="k" style="left:57.803%;top:51.622%;width:1.630%;height:1.104%;--c:#fff;animation-duration:3s;animation-delay:-0.00s"></div>
+<div class="k" style="left:59.821%;top:51.622%;width:1.630%;height:1.104%;--c:#fff;animation-duration:4s;animation-delay:-0.70s"></div>
+<div class="k" style="left:65.877%;top:51.622%;width:1.630%;height:1.104%;--c:#fff;animation-duration:5s;animation-delay:-1.40s"></div>
+<div class="k" style="left:67.818%;top:51.622%;width:1.630%;height:1.104%;--c:#fff;animation-duration:3s;animation-delay:-2.10s"></div>
+<div class="k" style="left:72.632%;top:51.622%;width:1.630%;height:1.104%;--c:#fff;animation-duration:4s;animation-delay:-2.80s"></div>
+<div class="k" style="left:75.854%;top:51.622%;width:1.630%;height:1.104%;--c:#fff;animation-duration:5s;animation-delay:-3.50s"></div>
+<div class="k" style="left:86.141%;top:51.622%;width:1.630%;height:1.104%;--c:#fff;animation-duration:3s;animation-delay:-4.20s"></div>
+<div class="k" style="left:88.160%;top:51.622%;width:1.630%;height:1.104%;--c:#fff;animation-duration:4s;animation-delay:-4.90s"></div>
+<div class="k" style="left:90.140%;top:51.622%;width:1.630%;height:1.104%;--c:#fff;animation-duration:5s;animation-delay:-5.60s"></div>
+<div class="k" style="left:31.599%;top:80.607%;width:1.708%;height:1.794%;--c:#fff;animation-duration:4s;animation-delay:-0.00s"></div>
+<div class="k" style="left:38.548%;top:80.607%;width:2.407%;height:1.794%;--c:#fff;animation-duration:4s;animation-delay:-3.00s"></div>
+<div class="k" style="left:31.599%;top:83.782%;width:1.708%;height:1.794%;--c:#fff;animation-duration:4s;animation-delay:-1.00s"></div>
+<div class="k" style="left:38.548%;top:83.782%;width:2.407%;height:1.794%;--c:#fff;animation-duration:4s;animation-delay:-2.30s"></div>
+<div class="k" style="left:31.599%;top:87.026%;width:1.708%;height:1.794%;--c:#fff;animation-duration:4s;animation-delay:-2.00s"></div>
+<div class="k" style="left:38.548%;top:87.026%;width:2.407%;height:1.794%;--c:#fff;animation-duration:4s;animation-delay:-1.60s"></div>
+<div class="k" style="left:31.599%;top:90.269%;width:1.708%;height:1.794%;--c:#fff;animation-duration:4s;animation-delay:-3.00s"></div>
+<div class="k" style="left:38.548%;top:90.269%;width:2.407%;height:1.794%;--c:#fff;animation-duration:4s;animation-delay:-0.90s"></div>
+<div class="k" style="left:61.762%;top:67.219%;width:3.028%;height:1.794%;--c:#fff;animation-duration:3.2s;animation-delay:-3.20s"></div>
+<div class="k" style="left:65.062%;top:67.219%;width:3.028%;height:1.794%;--c:#fff;animation-duration:3.2s;animation-delay:-2.40s"></div>
+<div class="k" style="left:65.062%;top:69.565%;width:3.028%;height:1.794%;--c:#fff;animation-duration:3.2s;animation-delay:-1.60s"></div>
+<div class="k" style="left:61.762%;top:69.565%;width:3.028%;height:1.794%;--c:#fff;animation-duration:3.2s;animation-delay:-0.80s"></div>
+<div class="k" style="left:89.014%;top:67.357%;width:3.028%;height:1.794%;--c:#fff;animation-duration:3.2s;animation-delay:-3.20s"></div>
+<div class="k" style="left:92.275%;top:67.357%;width:3.028%;height:1.794%;--c:#fff;animation-duration:3.2s;animation-delay:-2.40s"></div>
+<div class="k" style="left:92.275%;top:69.703%;width:3.028%;height:1.794%;--c:#fff;animation-duration:3.2s;animation-delay:-1.60s"></div>
+<div class="k" style="left:89.014%;top:69.703%;width:3.028%;height:1.794%;--c:#fff;animation-duration:3.2s;animation-delay:-0.80s"></div>
+<div class="k" style="left:80.124%;top:77.709%;width:3.339%;height:2.070%;--c:#fff;animation-duration:4.5s;animation-delay:-4.50s"></div>
+<div class="k" style="left:89.247%;top:77.640%;width:3.339%;height:2.070%;--c:#fff;animation-duration:4.5s;animation-delay:-4.00s"></div>
+<div class="k" style="left:91.887%;top:82.471%;width:3.339%;height:2.070%;--c:#fff;animation-duration:4.5s;animation-delay:-3.50s"></div>
+<div class="k" style="left:90.217%;top:87.509%;width:3.339%;height:2.070%;--c:#fff;animation-duration:4.5s;animation-delay:-3.00s"></div>
+<div class="k" style="left:90.217%;top:90.131%;width:3.339%;height:2.070%;--c:#fff;animation-duration:4.5s;animation-delay:-2.50s"></div>
+<div class="k" style="left:76.592%;top:90.062%;width:3.339%;height:2.070%;--c:#fff;animation-duration:4.5s;animation-delay:-2.00s"></div>
+<div class="k" style="left:76.592%;top:83.437%;width:3.339%;height:2.070%;--c:#fff;animation-duration:4.5s;animation-delay:-1.50s"></div>
+<div class="k" style="left:76.592%;top:80.883%;width:3.339%;height:2.070%;--c:#fff;animation-duration:4.5s;animation-delay:-1.00s"></div>
+<div class="k" style="left:80.124%;top:80.883%;width:3.339%;height:2.070%;--c:#fff;animation-duration:4.5s;animation-delay:-0.50s"></div>
+<div class="f h" style="left:83.463%;top:78.606%;width:1.747%;height:0.345%"><i style="animation-duration:1.8s;animation-direction:reverse"></i></div>
+<div class="f h" style="left:86.491%;top:78.606%;width:2.756%;height:0.345%"><i style="animation-duration:1.8s;animation-direction:normal"></i></div>
+<div class="f h" style="left:83.463%;top:81.781%;width:1.747%;height:0.345%"><i style="animation-duration:1.8s;animation-direction:reverse"></i></div>
+<div class="f h" style="left:86.491%;top:81.781%;width:3.960%;height:0.345%"><i style="animation-duration:1.8s;animation-direction:normal"></i></div>
+<div class="f h" style="left:79.969%;top:84.334%;width:1.203%;height:0.345%"><i style="animation-duration:1.8s;animation-direction:normal"></i></div>
+<div class="f h" style="left:79.969%;top:91.028%;width:1.203%;height:0.345%"><i style="animation-duration:1.8s;animation-direction:normal"></i></div>
+<div class="f h" style="left:87.228%;top:88.406%;width:3.028%;height:0.345%"><i style="animation-duration:1.8s;animation-direction:normal"></i></div>
+<div class="f h" style="left:87.228%;top:91.028%;width:3.028%;height:0.345%"><i style="animation-duration:1.8s;animation-direction:normal"></i></div>
+<div class="f v" style="left:81.056%;top:84.472%;width:0.233%;height:8.351%"><i style="animation-duration:2.2s;animation-direction:normal"></i></div>
+<div class="f v" style="left:87.112%;top:88.544%;width:0.233%;height:3.796%"><i style="animation-duration:2s;animation-direction:reverse"></i></div>
+<div class="o" style="left:48.874%;top:68.047%;width:17.624%;height:31.332%;transform:scaleY(0.507)"><div class="spin" style="animation-duration:9s"><b></b></div></div>
+<div class="o" style="left:55.823%;top:80.400%;width:3.727%;height:6.625%;transform:scaleY(2.396)"><div class="spin" style="animation-duration:6s"><b></b></div></div>
+<div class="g" style="left:49.030%;top:85.783%;width:1.708%;height:3.037%;--c:#ffb347;animation-duration:1.4s;animation-delay:-0.00s"></div>
+<div class="s" style="left:44.643%;top:62.457%;width:24.845%;height:32.436%"><i></i></div>
+<div class="s" style="left:71.817%;top:62.457%;width:24.689%;height:32.436%"><i></i></div>
+<div class="s wide" style="left:4.270%;top:5.176%;width:91.421%;height:52.450%"><i></i></div>
 </div></body></html>
